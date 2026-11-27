@@ -72,11 +72,10 @@ Supported formats include:
 | Qwen3 8B | Language model |
 | Ollama | Local LLM execution |
 | MySQL | Persistent memory storage |
-| CustomTkinter | Desktop interface |
 | Tavily | Web search |
-| PyPDF | PDF processing |
-| python-docx | DOCX processing |
-| Git & GitHub | Version control |
+| PyPDF | PDF reading |
+| python-docx | DOCX reading |
+| Requests | HTTP requests |
 
 ## Architecture
 
