@@ -1,4 +1,7 @@
+
 requests
 tavily-python
 pypdf
 python-docx
+customtkinter
+psutil
