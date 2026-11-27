@@ -1,0 +1,4 @@
+requests
+tavily-python
+pypdf
+python-docx
